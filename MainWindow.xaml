@@ -28,7 +28,8 @@
         <Border Background="#1E1E1E"
                 Padding="15"
                 CornerRadius="8"
-                HorizontalAlignment="Center">
+                HorizontalAlignment="Center"
+                >
 
             <ItemsControl ItemsSource="{Binding Characters}">
                 <ItemsControl.ItemsPanel>
@@ -43,8 +44,9 @@
                             <!-- Cursor -->
                             <TextBlock Text="|"
                                Foreground="White"
-                               FontSize="22" 
+                               FontSize="14" 
                                Opacity="{Binding CursorOpacity}"
+                                       VerticalAlignment="Center"
                                        
                                       />
 
