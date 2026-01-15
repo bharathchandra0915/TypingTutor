@@ -6,8 +6,25 @@
         xmlns:local="clr-namespace:TypingTutor"
         mc:Ignorable="d"
         Title="TypingTutor" Height="450" Width="800" Foreground="White" Background="#121212">
-    
-    <Grid Margin="100">
-        <TextBlock Text="{Binding DisplayText}" FontSize="22" TextWrapping="NoWrap" Foreground="Gray" VerticalAlignment="Top" HorizontalAlignment="Center"/>
+
+    <Grid Margin="50">
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        
+        <!--Paragraph Display-->
+        <TextBlock Grid.Row="0" Text="{Binding DisplayText}" FontSize="22" TextWrapping="NoWrap" Foreground="Gray" VerticalAlignment="Top" HorizontalAlignment="Center"/>
+
+        <!-- USer Input Box  : This is to just catch the key stroke nothing else. no text is shown-->
+        <TextBox Grid.Row="1" FontSize="18" Background="#1E1E1E" Foreground="White" CaretBrush="Transparent" BorderThickness="0" Focusable="True">
+
+            <TextBox.InputBindings>
+                <KeyBinding Key="A" Command="{Binding KeyPressedCommand}" CommandParameter="{x:Static Key.A}"/>
+            </TextBox.InputBindings>
+        </TextBox>
+
+
     </Grid>
+  
 </Window>
