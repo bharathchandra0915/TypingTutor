@@ -26,5 +26,10 @@ namespace TypingTutor
         {
             Keyboard.Focus(sender as UIElement);
         }
+
+        private void RestartButton_Click(object sender, RoutedEventArgs e)
+        {
+            Keyboard.Focus(InputBox);
+        }
     }
 }

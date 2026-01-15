@@ -25,6 +25,28 @@ namespace TypingTutor.Models
             }
         }
 
+        private double _cursorOpacity;
+        public double CursorOpacity
+        {
+            get => _cursorOpacity;
+            set
+            {
+                _cursorOpacity = value;
+                OnPropertyChanged();
+            }
+        }
+
+        private bool _isCursorHere;
+        public bool IsCursorHere
+        {
+            get => _isCursorHere;
+            set
+            {
+                _isCursorHere = value;
+                OnPropertyChanged();
+            }
+        }
+
         public event PropertyChangedEventHandler PropertyChanged;
         private void OnPropertyChanged([CallerMemberName] string name = null)
         {
